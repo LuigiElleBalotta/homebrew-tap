@@ -1,9 +1,9 @@
 cask "mcp-hub" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.4.1"
-  sha256 arm:   "9ef0c7d72aa6a39a1c594e3c6d1bc61a77b2ae605f2801c7334b663809c495ab",
-         intel: "6dc0ca339033dd23a19eb49f0ddcf65181182edcf06398dd6734b1bb148eff36"
+  version "1.4.2"
+  sha256 arm:   "66bda7f8f803719ce9229f0e4c517d5de313bb1f6ae235db5a0e101db110cb2c",
+         intel: "9b531ab90bb0de4a8b37305c362b6e74343b96842954749bfe5e66c738de4dbb"
 
   url "https://github.com/LuigiElleBalotta/mcp-hub/releases/download/#{version}/mcp-hub-gui-macos-#{arch}.zip"
   name "mcp-hub"
